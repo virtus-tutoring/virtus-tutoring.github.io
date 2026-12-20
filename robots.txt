@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://virtus-tutoring.github.io/sitemap.xml
